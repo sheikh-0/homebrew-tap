@@ -6,7 +6,10 @@ class Kmshot < Formula
   license "MIT"
 
   depends_on :macos
-  depends_on macos: :sonoma
+
+  on_macos do
+    depends_on macos: :sonoma
+  end
 
   def install
     system "./build.sh"
