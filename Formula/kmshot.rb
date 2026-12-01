@@ -1,8 +1,8 @@
 class Kmshot < Formula
-  desc "Menu-bar screenshot tool: select, wait 5s, capture, annotate, copy"
+  desc "Menu-bar screenshot and screen-recording tool with annotations"
   homepage "https://github.com/sheikh-0/kmshot"
-  url "https://github.com/sheikh-0/kmshot/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "41b51355dec8241be811983c178a9b508c4192e1cb048abc5da6e9dd21d7bd82"
+  url "https://github.com/sheikh-0/kmshot/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "2fb76d409c0cf239a2da08febe8ff6d6fd8135efebe8a2a926a81e785b67c4f0"
   license "MIT"
 
   depends_on :macos
